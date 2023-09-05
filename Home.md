@@ -10,11 +10,11 @@ Whoever learns, gets a head start. Not only during school, but also afterwards: 
 
 2,000,000 users - Breens Network serves more than two million students, faculty and staff in secondary education, secondary vocational education and higher education. They experience on a daily basis how our digital transformation contributes to:
 
-    the effectiveness, output quality, (cost) efficiency and flexibility of their organization;
+*     the effectiveness, output quality, (cost) efficiency and flexibility of their organization;
 
-    optimize learning, in every possible way, and thus support the learning organization;
+*     optimize learning, in every possible way, and thus support the learning organization;
 
-    achieve strategic, operational and personal objectives.
+*     achieve strategic, operational and personal objectives.
 
 Context
 
@@ -58,11 +58,11 @@ The expected number of users varies by school. This can range from 1,500 to 25,0
 
 The different roles that use the application are:
 
-    Administration / reception – processing sick/absence reports
+*     Administration / reception – processing sick/absence reports
 
-    Teacher – checking the overview and/or making changes manually
+*     Teacher – checking the overview and/or making changes manually
 
-    Automated exchange with DUO
+*     Automated exchange with DUO
 
 The link with the student tracking system and/or timetable system must be flexible, so that it can be switched quickly between systems (onboarding) and if the systems to be linked are changed, the historical data must not change. Being able to onboard a customer quickly is a prerequisite, whereby the application must support multi-tenancy and be offered as SaaS to the customer.
 
@@ -70,10 +70,10 @@ It only needs to be available in Dutch. The stored data must be GDPR compliant a
 
 The delivery must contain the following components:
 
-    Presentation
+*     Presentation
 
-    Transfer to developers Breens Network
+*     Transfer to developers Breens Network
 
-    Documented
+*     Documented
 
-    Be maintainable for the future and secure
+*     Be maintainable for the future and secure
